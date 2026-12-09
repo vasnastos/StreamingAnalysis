@@ -1,0 +1,7 @@
+Model,Mean MAE (Mbit/s),Mean MSE,Mean RMSE (Mbit/s),Mean MAPE (%),Mean R2
+Previous interval,245.34,103128.9,312.01,6.65,0.206
+Mean of previous 60 intervals,285.11,133787.3,352.92,7.72,0.014
+Mean of first 80%,308.64,159546.6,384.93,8.23,-0.173
+Simple LSTM,276.11,128605.9,347.2,7.35,0.029
+Bidirectional LSTM,286.46,142171.3,362.75,7.67,-0.04
+Stacked LSTM,307.37,169140.7,392.43,8.04,-0.208
