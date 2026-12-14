@@ -1,0 +1,10 @@
+,Weekdays,Weekend
+Flows,179191081.0,67433595.0
+Median bytes per flow,58.0,58.0
+Mean bytes per flow,9034.612138050554,4069.0080229743053
+Flows with 1 packet (%),90.23417800576804,93.0462049368716
+"KS distance D, weekdays vs weekend (pooled)",0.029210813061333663,
+KS p-value,0.0,
+Mann-Whitney p-value,0.0,
+Mean KS D between two weekdays,0.2012830457752131,
+Mean KS D weekday vs weekend day,0.1379190646252323,

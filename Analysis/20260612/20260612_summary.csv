@@ -1,0 +1,23 @@
+,Value
+Flows,41527553
+Share of all flows in the file (%),53.30997150078428
+First to last flow start (s),899.968885
+New flows per second,46143.320832697456
+Inter-arrival time CV,1.046334148742457
+Flows active until the last second of the file (%),0.1569801139017269
+Flows with 1 packet (%),91.06735472711335
+One-direction flows (%),97.41552554276434
+Bytes carried by top 1% of flows (%),97.00080255817848
+Bytes carried by top 10% of flows (%),99.23999678731168
+Median bytes per flow,66.0
+Mean bytes per flow,7223.944156738539
+Missing Bits/s values (%),91.57392201750967
+"Spearman Packets~Bytes, same flow",0.5211428107547164
+Spearman Bytes(t)~Bytes(t+1),0.009557953034787368
+"ACF per flow, lag 1",0.026889805824557557
+"ACF per flow, lag 10",0.011558450632535185
+"ACF per flow, lag 100",0.007067726593506337
+"ACF per 0.1 s, lag 1",0.1016696199474587
+"ACF per 0.1 s, lag 10",0.09140644837803323
+Best baseline (MAE),Train median
+Best baseline MAE,4822.486335577225
